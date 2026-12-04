@@ -95,3 +95,5 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .legal h3 { margin: 24px 0 8px; font-size: 21px; line-height: 1.25; }
 .legal p { margin-bottom: 12px; }
 .legal-source { margin-top: 20px; color: var(--muted); }
+
+.legal address { margin-bottom: 12px; font-style: normal; }
