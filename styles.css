@@ -97,3 +97,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .legal-source { margin-top: 20px; color: var(--muted); }
 
 .legal address { margin-bottom: 12px; font-style: normal; }
+
+.name-origin { padding-block: clamp(26px, 4vw, 46px); border-bottom: 1px solid var(--line); }
+.name-origin h2 { font-size: clamp(23px, 2.5vw, 30px); line-height: 1.15; }
+.name-origin p { max-width: 62ch; font-size: 17px; line-height: 1.55; color: var(--muted); }
