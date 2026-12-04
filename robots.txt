@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://fluunt.de/sitemap.xml
