@@ -76,7 +76,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
   .hero p { max-width: 53ch; }
 }
 @media (max-width: 690px) {
-  .academy h2 br, .interim h2 br { display: none; }
+  .academy h2 br, .interim h2 br, .advisory h2 br { display: none; }
   .cards { grid-template-columns: 1fr; }
   .card-copy { padding: 20px; }
   .header nav { gap: 10px 14px; font-size: 14px; }
