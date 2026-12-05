@@ -114,18 +114,12 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 
 .pronunciation { white-space: nowrap; }
 
-@media (width > 820px) {
-  .hero { position: relative; isolation: isolate; }
-  .hero::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: 0 0 24px auto;
-    width: clamp(240px, 30vw, 560px);
-    background:
-      linear-gradient(90deg, var(--surface), transparent),
-      url("assets/calm-water.webp") center / cover no-repeat;
-    opacity: .42;
-    pointer-events: none;
-  }
+.hero { position: relative; }
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 8px 0 auto;
+  height: clamp(14px, 2.8vw, 40px);
+  background: url("assets/flow-line.png") 0 0 / 100% 100% no-repeat;
+  pointer-events: none;
 }
