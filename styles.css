@@ -47,7 +47,7 @@ main, section[id] { scroll-margin-top: 100px; }
 h1, h2 { font-weight: 400; }
 h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.066em; line-height: .96; }
 .hero p { max-width: 39ch; font-size: clamp(18px, 1.7vw, 23px); line-height: 1.42; color: var(--muted); }
-.hero p + p { margin-top: 12px; }
+.hero p + p, .hero .hero-motto { margin-top: 12px; }
 .services { padding-block: 0 64px; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .card { display: flex; flex-direction: column; min-width: 0; background: white; border: 1px solid var(--line); border-top: 4px solid var(--accent); }
@@ -120,7 +120,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
     content: "";
     position: absolute;
     z-index: -1;
-    inset: 48% 0 24px auto;
+    inset: 65% 0 24px auto;
     width: clamp(280px, 42vw, 680px);
     background: url("assets/calm-water.webp") right bottom / cover no-repeat;
     mask-image: radial-gradient(ellipse 96% 112% at bottom right, #000 0%, #0009 42%, transparent 100%);
