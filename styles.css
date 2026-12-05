@@ -120,12 +120,11 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
     content: "";
     position: absolute;
     z-index: -1;
-    inset: 0 0 24px auto;
-    width: clamp(240px, 30vw, 560px);
-    background:
-      linear-gradient(90deg, var(--surface), transparent),
-      url("assets/calm-water.webp") center / cover no-repeat;
-    opacity: .42;
+    inset: 48% 0 24px auto;
+    width: clamp(280px, 42vw, 680px);
+    background: url("assets/calm-water.webp") right bottom / cover no-repeat;
+    mask-image: radial-gradient(ellipse 96% 112% at bottom right, #000 0%, #0009 42%, transparent 100%);
+    opacity: .31;
     pointer-events: none;
   }
 }
