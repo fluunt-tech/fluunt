@@ -114,18 +114,20 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 
 .pronunciation { white-space: nowrap; }
 
+.hero { position: relative; isolation: isolate; padding-bottom: 68px; }
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 20px auto;
+  height: 56px;
+  width: min(90vw, 680px);
+  background: url("assets/calm-water.webp") right bottom / cover no-repeat;
+  mask-image: radial-gradient(ellipse 96% 112% at bottom right, #000 0%, #0009 42%, transparent 100%);
+  opacity: .31;
+  pointer-events: none;
+}
 @media (width > 820px) {
-  .hero { position: relative; isolation: isolate; padding-bottom: 104px; }
-  .hero::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: auto 0 36px auto;
-    height: 82px;
-    width: min(74vw, 1120px);
-    background: url("assets/calm-water.webp") right bottom / cover no-repeat;
-    mask-image: radial-gradient(ellipse 96% 112% at bottom right, #000 0%, #0009 42%, transparent 100%);
-    opacity: .31;
-    pointer-events: none;
-  }
+  .hero { padding-bottom: 104px; }
+  .hero::before { bottom: 36px; height: 82px; width: min(74vw, 1120px); }
 }
