@@ -114,3 +114,5 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .name-origin p { max-width: 62ch; font-size: 17px; line-height: 1.55; color: var(--muted); }
 
 .pronunciation { white-space: nowrap; }
+
+.service-link { column-gap: .6em; }
