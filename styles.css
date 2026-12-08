@@ -41,7 +41,7 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
 .header nav a { text-decoration: none; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .language { font-size: 13px; font-weight: 600; padding: 5px 9px; border: 1px solid var(--line); }
-main, section[id] { scroll-margin-top: 100px; }
+main, section[id], .legal h2[id] { scroll-margin-top: 100px; }
 .hero { padding-block: clamp(36px, 5vw, 72px) 24px; }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: center; gap: 22px 48px; padding-bottom: 26px; }
 h1, h2 { font-weight: 400; }
