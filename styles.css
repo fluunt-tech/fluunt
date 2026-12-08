@@ -145,3 +145,5 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
   .fluunt-network summary > span::before { content: "⌃"; }
   .fluunt-network .network-subpages { position: absolute; z-index: 3; inset: auto 0 100%; box-shadow: 0 -6px 16px #22282d1a; }
 }
+
+.page-faq { padding-block: clamp(40px, 6vw, 72px); margin-inline: auto; }
