@@ -147,3 +147,6 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 }
 
 .page-faq { padding-block: clamp(40px, 6vw, 72px); margin-inline: auto; }
+
+[aria-labelledby="faq-title"] > details { margin-top: 0; border-block-end: 0; }
+[aria-labelledby="faq-title"] > details:first-of-type { border-block-start: 0; }
