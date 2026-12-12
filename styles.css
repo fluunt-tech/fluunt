@@ -39,7 +39,7 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
 .logo::after { content: ""; position: absolute; inset: 0; background: var(--ink); mask: url("assets/fluunt-logo.png") center / contain no-repeat; clip-path: inset(0 0 0 30%); }
 .header nav, .footer nav { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
 .header nav a { text-decoration: none; }
-.header nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.header nav a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .language { font-size: 13px; font-weight: 400; padding: 5px 9px; border: 1px solid var(--line); }
 main, section[id], .legal h2[id] { scroll-margin-top: 100px; }
 .hero { padding-block: clamp(36px, 5vw, 72px) 24px; }
@@ -80,9 +80,9 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .certification-details summary { padding-block: 15px; font-weight: 650; cursor: pointer; }
 .certification-details p { margin: 0 0 12px; }
 .certification-details p:last-child { margin-bottom: 16px; }
+.footer a, .footer a:hover { text-decoration: none; }
 .footer { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px 24px; padding-block: 24px; font-size: 14px; }
 .footer nav.footer-links { display: block; }
-.footer a { text-underline-offset: .2em; }
 @media (max-width: 820px) {
   .wrap { width: calc(100% - 36px); }
   .header-inner { min-height: 70px; }
@@ -127,7 +127,8 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .fluunt-network h2 { margin: 0 0 14px; font-size: 20px; font-weight: 500; letter-spacing: normal; }
 .fluunt-network ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 8px; list-style: none; margin: 0; padding: 0; }
 .fluunt-network a, .fluunt-network summary { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; padding: 9px 13px; border: 1px solid #ded9ce; border-inline-start: 3px solid var(--network-accent, #535a60); background: #fff; color: #22282d; font-size: 15px; }
-.fluunt-network a:hover, .fluunt-network a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+.fluunt-network a { text-decoration: none; }
+.fluunt-network a:hover, .fluunt-network a:focus-visible { background: #f6f4ef; text-decoration: none; }
 .fluunt-network a[aria-current="page"] { font-weight: 700; }
 .fluunt-network .network-academy { --network-accent: #fd17cc; }
 .fluunt-network .network-interim { --network-accent: #31b6fd; }
