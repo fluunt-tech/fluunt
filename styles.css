@@ -40,7 +40,7 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
 .header nav, .footer nav { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
 .header nav a { text-decoration: none; }
 .header nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .2em; }
-.language { font-size: 13px; font-weight: 600; padding: 5px 9px; border: 1px solid var(--line); }
+.language { font-size: 13px; font-weight: 400; padding: 5px 9px; border: 1px solid var(--line); }
 main, section[id], .legal h2[id] { scroll-margin-top: 100px; }
 .hero { padding-block: clamp(36px, 5vw, 72px) 24px; }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: center; gap: 22px 48px; padding-bottom: 26px; }
@@ -156,66 +156,3 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 
 /* Compensate for the transparent border in the official PCC image. */
 .certification-badges .pcc-badge { transform: scale(1.17); }
-
-.header .mobile-contact,
-.header .menu-toggle { display: none; }
-
-@media (max-width: 700px) {
-  .header-inner { gap: 8px; }
-  .header .logo { flex: none; width: 104px; }
-  .header nav { font-size: 13px; }
-  .menu-ready .header-inner { position: relative; flex-wrap: nowrap; padding-block: 0; }
-  .menu-ready .mobile-contact {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    margin-left: auto;
-    white-space: nowrap;
-    color: #fff;
-    background: #0876ad;
-    padding-inline: 10px;
-    font-size: 13px;
-  }
-  .menu-ready .menu-toggle {
-    display: grid;
-    place-content: center;
-    gap: 4px;
-    width: 44px;
-    height: 44px;
-    flex: none;
-    padding: 0;
-    border: 1px solid var(--line);
-    background: white;
-    color: var(--ink);
-  }
-  .menu-toggle span { display: block; width: 18px; height: 2px; background: currentColor; }
-  .menu-ready .header-inner nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 0;
-    width: min(100%, 300px);
-    max-height: calc(100dvh - 70px);
-    overflow-y: auto;
-    padding: 8px 18px;
-    background: white;
-    border: 1px solid var(--line);
-    box-shadow: 0 8px 20px #062d5014;
-  }
-  .menu-ready .menu-toggle[aria-expanded="true"] + nav { display: grid; gap: 0; }
-  .menu-ready .header-inner nav a { padding-block: 12px; }
-  .menu-ready .header-inner nav {
-    align-items: stretch;
-  }
-  .menu-ready .header-inner nav .nav-contact {
-    padding-inline: 17px;
-    background: #0876ad;
-    color: #fff;
-  }
-  .menu-ready .header-inner nav .language {
-    justify-self: start;
-    margin-block: 4px;
-    padding: 8px 12px;
-    font-size: 12px;
-  }
-}
