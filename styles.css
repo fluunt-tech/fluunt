@@ -52,9 +52,9 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .services { padding-block: 0 64px; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .card { display: flex; flex-direction: column; min-width: 0; background: white; border: 1px solid var(--line); border-top: 4px solid var(--accent); }
-.card.academy { --accent: #fd17cc; --button: #a41980; --on-button: white; }
-.card.interim { --accent: #31b6fd; --button: #0876b5; --on-button: white; }
-.card.advisory { --accent: #f3c928; --button: #f3c928; --on-button: var(--ink); }
+.card.academy { --accent: #fd17cc; --button: #a41980; --button-hover: #89116b; --on-button: white; }
+.card.interim { --accent: #31b6fd; --button: #0876b5; --button-hover: #06659b; --on-button: white; }
+.card.advisory { --accent: #f3c928; --button: #f3c928; --button-hover: #e5b711; --on-button: var(--ink); }
 .card img { display: block; width: 100%; height: auto; aspect-ratio: 2.15; object-fit: cover; }
 .academy img { object-position: 53% 37%; }
 .advisory img { object-position: 50% 34%; }
@@ -64,7 +64,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .card h2 { margin-top: 9px; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.04; letter-spacing: -.036em; }
 .card h2 + p { margin-block: 13px 22px; color: var(--muted); font-size: 17px; line-height: 1.48; overflow-wrap: anywhere; }
 .service-link { display: inline-flex; margin-top: auto; padding: 10px 13px; background: var(--button); color: var(--on-button); text-decoration: none; font-weight: 600; }
-.service-link:hover { text-decoration: underline; text-underline-offset: .22em; }
+.service-link:hover { background: var(--button-hover); }
 .approach { background: white; border-block: 1px solid var(--line); padding-block: clamp(45px, 7vw, 82px); }
 .approach-inner { display: grid; grid-template-columns: 1fr 1.35fr; gap: 18px 56px; }
 .approach h2 { font-size: clamp(32px, 4vw, 54px); line-height: 1.02; letter-spacing: -.05em; }
