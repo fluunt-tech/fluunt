@@ -186,3 +186,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 
 /* Compensate for the transparent border in the official PCC image. */
 .certification-badges .pcc-badge { transform: scale(1.17); }
+
+.action-arrow { display: inline-block; flex: none; }
+.action-arrow--forward { rotate: -90deg; }
+.action-arrow--external { rotate: -135deg; }
