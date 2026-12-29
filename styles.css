@@ -61,17 +61,17 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .card-copy { display: flex; flex: 1; flex-direction: column; align-items: start; padding: clamp(17px, 2.3vw, 29px); }
 .card-name { font-size: 12px; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
 .card-name::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 9px; vertical-align: .08em; background: var(--accent); }
-.card h2 { margin-top: 9px; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.04; letter-spacing: -.036em; }
+.card h2, .water h2 { margin-top: 9px; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.04; letter-spacing: -.036em; }
 .card h2 + p { margin-block: 13px 22px; color: var(--muted); font-size: 17px; line-height: 1.48; overflow-wrap: anywhere; }
 .service-link { display: inline-flex; margin-top: auto; padding: 10px 13px; background: var(--button); color: var(--on-button); text-decoration: none; font-weight: 600; }
 .service-link:hover { background: var(--button-hover); }
 .approach { background: white; border-block: 1px solid var(--line); padding-block: clamp(45px, 7vw, 82px); }
 .approach-inner { display: grid; grid-template-columns: 1fr 1.35fr; gap: 18px 56px; }
 .approach h2 { font-size: clamp(32px, 4vw, 54px); line-height: 1.02; letter-spacing: -.05em; }
-.approach p { font-size: 19px; line-height: 1.53; color: var(--muted); max-width: 62ch; }
+.approach p, .water-copy p { font-size: 19px; line-height: 1.53; color: var(--muted); max-width: 62ch; }
 .profile { grid-template-columns: 160px minmax(0, 1fr); }
 .profile-photo { display: block; width: 160px; max-width: 100%; height: auto; border-radius: 50%; }
-.profile-copy p { margin-top: 14px; }
+.profile-copy p, .water-copy p + p { margin-top: 14px; }
 .certifications { margin-top: 24px; }
 .certifications h3 { margin: 0 0 12px; font-size: 20px; font-weight: 400; }
 .certification-badges {
@@ -179,6 +179,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 
 .page-faq { padding-block: clamp(40px, 6vw, 72px); margin-inline: auto; }
 
+.water + .faq-band { background: white; }
 .faq-band { background: var(--surface); }
 .faq-band h2 { font-size: clamp(32px, 4vw, 51px); font-weight: 400; line-height: 1.1; letter-spacing: -.045em; margin: 0 0 14px; }
 .faq-band details { margin-top: 0; border-block-end: 0; }
@@ -190,3 +191,26 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .action-arrow { display: inline-block; flex: none; }
 .action-arrow--forward { rotate: -90deg; }
 .action-arrow--external { rotate: -135deg; }
+
+/* Minds Like Water */
+.water { position: relative; background: var(--surface); isolation: isolate }
+.water-copy { position: relative; z-index: 1; width: 53%; padding: clamp(54px,6vw,92px) 0 }
+.see { position: absolute; inset: 0 0 0 46%; z-index: 0 }
+.see video { display: block; width: 100%; height: 100%; object-fit: cover; mask-image: linear-gradient(90deg,transparent,#00000005 11%,#00000013 21%,#00000030 32%,#0000005a 43%,#0000008c 54%,#000000bd 65%,#000000e0 76%,#000000f6 88%,black),linear-gradient(transparent,#00000014 6%,#00000054 14%,#000000ac 23%,#000000ea 33%,black 45%); mask-composite: intersect }
+.motion:not([hidden]) { position: absolute; bottom: 20px; right: 20px; border: 1px solid #fff9; border-radius: 50%; background: #ffffffe0; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; font-size: 0 }
+.motion:before { content: ""; width: 10px; height: 14px; border-inline: 3px solid #21363e; box-sizing: border-box }
+.motion.paused:before { border: none; background: #21363e; clip-path: polygon(0 0,100% 50%,0 100%) }
+@media(max-width: 800px) {
+.water-copy { width: 100%; padding: 40px 0 0 }
+.see { position: relative; inset: auto; height: clamp(240px,55vw,320px) }
+.see video { mask-image: linear-gradient(transparent,#00000008 10%,#00000026 20%,#00000062 32%,#000000b5 45%,#000000ee 58%,black 70%) }
+}
+.water h2 { margin: 0 0 14px }
+.water { scroll-margin-top: 90px }
+.conversation { margin-top: 30px }
+.conversation a { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px; margin-top: 14px }
+.conversation a:hover { background: #34515c }
+.conversation a:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
+@media(max-width: 370px) {
+.conversation a { padding: 12px 10px; font-size: 15px }
+}
