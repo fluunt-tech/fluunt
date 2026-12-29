@@ -219,10 +219,10 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .water { scroll-margin-top: 90px }
 .water-copy p.water-question { margin-top: 24px }
 .text-link { font-size: 14px; text-decoration: underline; text-underline-offset: 5px; column-gap: .6em; }
-.conversation { margin-top: 22px }
-.conversation a { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px }
-.conversation a:hover { background: #34515c }
-.conversation a:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
+.conversation { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 27px; margin-top: 16px }
+.conversation .booking { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px }
+.conversation .booking:hover { background: #34515c }
+.conversation .booking:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
 @media(max-width: 370px) {
-.conversation a { padding: 12px 10px; font-size: 15px }
+.conversation .booking { padding: 12px 10px; font-size: 15px }
 }
