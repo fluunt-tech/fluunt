@@ -218,6 +218,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 }
 .water h2 { margin: 0 0 14px }
 .water { scroll-margin-top: 90px }
+.water-copy .water-origin { font-size: 17px; max-width: 69ch; }
 .water-copy p.water-question { margin-top: 24px }
 .text-link { font-size: 14px; text-decoration: underline; text-underline-offset: 5px; column-gap: .6em; }
 .conversation { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 27px; margin-top: 16px }
