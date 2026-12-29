@@ -218,7 +218,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .water h2 { margin: 0 0 14px }
 .water { scroll-margin-top: 90px }
 .conversation { margin-top: 30px }
-.conversation a { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px; margin-top: 14px }
+.conversation a { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px }
 .conversation a:hover { background: #34515c }
 .conversation a:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
 @media(max-width: 370px) {
