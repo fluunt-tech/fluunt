@@ -1,12 +1,13 @@
 const video = document.querySelector('.water video');
 const toggle = document.querySelector('.water .motion');
+const playText = toggle.textContent;
 const playLabel = toggle.getAttribute('aria-label');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let enabled = !reducedMotion.matches;
 let visible = false;
 
 function updateButton() {
-  toggle.classList.toggle('paused', video.paused);
+  toggle.textContent = video.paused ? playText : 'Pause';
   toggle.setAttribute('aria-label', video.paused ? playLabel : toggle.dataset.pause);
 }
 
