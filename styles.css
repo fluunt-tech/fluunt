@@ -216,9 +216,9 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .motion { position: absolute; z-index: 1; top: 10px; right: 18px; min-height: 32px; padding: 4px 10px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
 @media(max-width: 800px) {
 .water-copy { width: 100%; padding: 40px 0 0 }
-.water { padding-bottom: 165px; }
+.see { position: relative; height: clamp(165px, 45vw, 260px); }
 .motion { top: auto; bottom: 10px; }
-.see::after { background: linear-gradient(180deg, rgba(5,47,61,.74), rgba(5,56,70,.8) calc(100% - 155px), rgba(13,93,105,.22)); }
+.see::after { background: linear-gradient(180deg, #135665, rgba(13,93,105,.22) 50%); }
 }
 .water h2 { margin: 0 0 14px }
 .water-copy .water-origin { font-size: 17px; max-width: 69ch; }
