@@ -193,37 +193,40 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .action-arrow--external { rotate: -135deg; }
 
 /* Minds Like Water */
-.water { position: relative; background: var(--surface); isolation: isolate }
+.water { position: relative; isolation: isolate; background: #135665; color: white; --accent: white; scroll-margin-top: 90px; }
 .water-copy { position: relative; z-index: 1; width: 53%; padding: clamp(54px,6vw,92px) 0 }
-.see { position: absolute; inset: 0 0 0 46%; z-index: 0 }
-/* Keep the water visible behind the light playback control. */
-.see {
-  --water-corner: radial-gradient(ellipse 75% 55% at top right, black 8%, #0009 48%, transparent);
+.water-copy p, .water .eyebrow, .water h2 { color: white; }
+.see { position: absolute; inset: 0; z-index: 0; background: #156373; }
+.see video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.45);
+  mix-blend-mode: luminosity;
+  opacity: .45;
 }
 .see::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 62% 48% at top right, #12374680, transparent);
+  background: linear-gradient(90deg, rgba(5,47,61,.78), rgba(5,56,70,.73) 46%, rgba(13,93,105,.28) 79%, rgba(13,93,105,.2));
 }
-.see video { display: block; width: 100%; height: 100%; object-fit: cover; mask-image: var(--water-corner), linear-gradient(90deg,transparent,#00000005 11%,#00000013 21%,#00000030 32%,#0000005a 43%,#0000008c 54%,#000000bd 65%,#000000e0 76%,#000000f6 88%,black),linear-gradient(transparent,#00000014 6%,#00000054 14%,#000000ac 23%,#000000ea 33%,black 45%); mask-composite: add, intersect }
 .motion { position: absolute; z-index: 1; top: 10px; right: 18px; min-height: 32px; padding: 4px 10px; border: 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
 @media(max-width: 800px) {
 .water-copy { width: 100%; padding: 40px 0 0 }
-.see { position: relative; inset: auto; height: clamp(240px,55vw,320px) }
+.water { padding-bottom: 165px; }
 .motion { top: auto; bottom: 10px; }
-.see::after { background: radial-gradient(ellipse 62% 48% at bottom right, #12374680, transparent); }
-.see video { mask-image: linear-gradient(transparent,#00000008 10%,#00000026 20%,#00000062 32%,#000000b5 45%,#000000ee 58%,black 70%) }
+.see::after { background: linear-gradient(180deg, rgba(5,47,61,.74), rgba(5,56,70,.8) calc(100% - 155px), rgba(13,93,105,.22)); }
 }
 .water h2 { margin: 0 0 14px }
-.water { scroll-margin-top: 90px }
 .water-copy .water-origin { font-size: 17px; max-width: 69ch; }
 .water-copy p.water-question { margin-top: 24px }
 .text-link { font-size: 14px; text-decoration: underline; text-underline-offset: 5px; column-gap: .6em; }
 .conversation { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 27px; margin-top: 16px }
-.conversation .booking { display: inline-flex; align-items: center; gap: .6em; background: var(--ink); color: white; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px }
-.conversation .booking:hover { background: #34515c }
+.conversation .booking { display: inline-flex; align-items: center; gap: .6em; background: white; color: #103f4a; text-decoration: none; padding: 13px 19px; font-weight: 600; font-size: 16px }
+.conversation .booking:hover { background: #e6f4f4 }
 .conversation .booking:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
 @media(max-width: 370px) {
 .conversation .booking { padding: 12px 10px; font-size: 15px }
