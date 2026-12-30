@@ -113,6 +113,7 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .footer { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px 24px; padding-block: 24px; font-size: 14px; }
 .footer nav.footer-links { display: block; }
 @media (max-width: 820px) {
+  .hero { padding-bottom: 24px; }
   .wrap { width: calc(100% - 36px); }
   .header-inner { min-height: 70px; }
   .hero-inner, .approach-inner { grid-template-columns: 1fr; }
