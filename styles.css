@@ -221,7 +221,8 @@ h1 { font-size: clamp(38px, 5.7vw, 80px); text-wrap: balance; letter-spacing: -.
 .see::after { background: linear-gradient(180deg, #135665, rgba(13,93,105,.22) 50%); }
 }
 .water h2 { margin: 0 0 14px }
-.water-copy .water-origin { font-size: 17px; max-width: 69ch; }
+.water-paper { display: inline-flex; align-items: baseline; margin-top: 10px; }
+.water-copy .water-origin { margin-top: 14px; font-size: 17px; max-width: 69ch; }
 .water-copy p.water-question { margin-top: 24px }
 .text-link { font-size: 14px; text-decoration: underline; text-underline-offset: 5px; column-gap: .6em; }
 .conversation { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 27px; margin-top: 16px }
